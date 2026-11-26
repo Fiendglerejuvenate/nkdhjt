@@ -1,0 +1,24 @@
+# 📡 Trading signals: https://194-242-56-10.sslip.io/m/gh
+# Rust build output
+/target
+Cargo.lock
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# cargo install outputs
+.cargo/
+
+# Miri cache
+.cache/
+
+# Example output
+/logs
